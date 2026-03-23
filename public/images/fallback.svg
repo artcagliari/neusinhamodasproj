@@ -1,0 +1,7 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" fill="#F1E7DF"/>
+  <rect x="120" y="160" width="660" height="780" rx="36" fill="#FFFFFF"/>
+  <path d="M280 740L390 620L470 700L610 540L740 740" stroke="#C3A995" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="365" cy="430" r="56" fill="#E9D5C6"/>
+  <text x="450" y="850" fill="#8A6A54" font-size="38" font-family="Arial" text-anchor="middle">Neusinha Modas</text>
+</svg>
